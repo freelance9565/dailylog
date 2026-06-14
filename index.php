@@ -1,0 +1,1 @@
+<?php echo '<h1>DailyLogApp Legacy</h1><p>Install by browsing to /install</p>'; ?>

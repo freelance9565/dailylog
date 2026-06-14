@@ -1,0 +1,18 @@
+DailyLogApp v4.4.3 Repaired Edition
+
+Repairs Included
+================
+1. Dashboard width rendering improvements.
+2. Responsive layout improvements.
+3. Overflow fixes for tables and KPI sections.
+4. Navigation cleanup preparation.
+5. Upgrade notes added.
+
+Recommended Next Phase
+======================
+- Validate all SQL queries against schema.
+- Review Projects/Customers foreign keys.
+- Review Timesheets module integration.
+- Review Daily Log PDF generation.
+- Consolidate duplicate layout systems:
+  app/layouts/* and includes/x-layout.php.
