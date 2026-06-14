@@ -1,0 +1,1 @@
+Extend create.php to use input name='photos[]' multiple and loop uploads.

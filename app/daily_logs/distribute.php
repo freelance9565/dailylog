@@ -1,0 +1,1 @@
+<?php echo 'Email Distribution Module v2.9';

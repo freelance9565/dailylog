@@ -1,0 +1,1 @@
+Next step: integrate employee/equipment selection into create.php and view.php.
